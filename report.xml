@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="test" tests="4" failures="0" time="345.095" timestamp="2026-12-07T13:55:38">
+    <testcase id="registrazione" name="registrazione" classname="registrazione" file="/home/runner/work/WearX/WearX/apps/mobile/.maestro/registrazione.yaml" time="139.49" timestamp="2026-12-07T13:55:38" status="SUCCESS"/>
+    <testcase id="voto" name="voto" classname="voto" file="/home/runner/work/WearX/WearX/apps/mobile/.maestro/voto.yaml" time="53.637" timestamp="2026-12-07T13:57:57" status="SUCCESS"/>
+    <testcase id="pubblica" name="pubblica" classname="pubblica" file="/home/runner/work/WearX/WearX/apps/mobile/.maestro/pubblica.yaml" time="109.576" timestamp="2026-12-07T13:58:51" status="SUCCESS"/>
+    <testcase id="seguire" name="seguire" classname="seguire" file="/home/runner/work/WearX/WearX/apps/mobile/.maestro/seguire.yaml" time="42.322" timestamp="2026-12-07T14:00:40" status="SUCCESS"/>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,11 @@
+
+Requested 1 shards, but it cannot be higher than the number of flows (0). Will use 1 shards instead.
+
+Waiting for flows to complete...
+[Passed] registrazione (2m 19s)
+[Passed] voto (54s)
+[Passed] pubblica (1m 50s)
+[Passed] seguire (42s)
+
+4/4 Flows Passed in 5m 45s
+
